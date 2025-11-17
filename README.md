@@ -1,6 +1,6 @@
 # Minimal c-VEP Speller
 
-This repository contains the documentation and resources to set up a minimal c-VEP speller BCI for communication using Psychopy. 
+This repository contains the documentation and resources to set up a minimal c-VEP speller BCI for communication using Psychopy. This implementation uses PsychoPy's TextBox2 for continuous stimulation, which might turn out slow. If your hardware does not reach good stimulation accuracy, consider the speller repository which makes use of PsychoPy's ImageStim. 
 
 ## Setup
 Use a simple terminal/cmd to go through the following steps.
